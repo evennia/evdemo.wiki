@@ -1,1 +1,1 @@
-Look at [evennia](http://evennia.com) - more info there.
+Look at [evennia](http://evennia.com) for more info.
